@@ -2,7 +2,7 @@
 
 This Group 4 notebook implements a complete machine learning workflow across three distinct real-world analytical tasks, demonstrating classification, similarity-based recommendation, and clustering techniques.
 
-## 🎯 Objectives
+##  Objectives
 
 This notebook implements the complete machine learning workflow required for:
 
@@ -13,7 +13,7 @@ This notebook implements the complete machine learning workflow required for:
 The workflow includes dataset inspection, data preparation, standardization, dimensionality reduction, model development, evaluation, visualization, and interpretation.
 
 
-## 📂 Datasets
+## Datasets
 
 | Dataset | Description |
 |---------|-------------|
@@ -23,7 +23,7 @@ The workflow includes dataset inspection, data preparation, standardization, dim
 
 ---
 
-## 🛠️ Technologies & Libraries
+## Technologies & Libraries
 
 - **Python 3.x**
 - **Jupyter Notebook**
@@ -33,7 +33,7 @@ The workflow includes dataset inspection, data preparation, standardization, dim
 - **Matplotlib** / **Seaborn** — data visualisation
 
 
-## 🔍 Data Preparation Findings
+## Data Preparation Findings
 
 1. The datasets contain **no missing values**, so no missing-value imputation is required.
 2. The **wine** dataset contains a numeric wine target representing the wine class. The remaining columns are chemical measurements used as predictors.
@@ -42,7 +42,7 @@ The workflow includes dataset inspection, data preparation, standardization, dim
 5. Numerical variables are **standardized** before PCA and distance-based analysis so that variables measured on different scales do not dominate the results.
 
 
-## 🍷 Part A — Wine Classification
+## Part A — Wine Classification
 
 ### Approach
 The objective is to classify wine according to their chemical properties using a **k-Nearest Neighbors (k-NN)** classifier. Because the wine dataset contains several numerical chemical measurements with different scales, predictors are first **standardized**. **PCA** is then applied to reduce dimensionality while retaining at least **95%** of the information in the standardized data.
@@ -56,7 +56,7 @@ The objective is to classify wine according to their chemical properties using a
 
 ---
 
-## 🐔 Part B — Agricultural Feed Recommendation
+## Part B — Agricultural Feed Recommendation
 
 ### Approach
 The agricultural supply company wants to recommend feed products that have similar performance characteristics. The Chickwts dataset contains chicken weights associated with different feed types, with **weight** used as the performance measure.
@@ -69,7 +69,7 @@ The agricultural supply company wants to recommend feed products that have simil
 
 ---
 
-## 🚔 Part C — Regional Crime Pattern Analysis (USArrests Clustering)
+## Part C — Regional Crime Pattern Analysis (USArrests Clustering)
 
 ### Approach
 The analysis aims to identify groups of states with similar crime characteristics by selecting key crime-related variables, standardizing the data, applying PCA for dimensionality reduction, determining the optimal number of clusters for both **K-Means** and **GMM**, and comparing the results.
@@ -89,7 +89,7 @@ Overall, states can be grouped based on similar crime patterns, and both K-Means
 
 ---
 
-## 🏁 Final Conclusion
+## Final Conclusion
 
 - **Wine classification:** PCA and hyperparameter-tuned k-NN produced strong classification performance.
 - **Feed recommendation:** PCA and cosine similarity provided a way of identifying feeds with similar observed performance patterns.
@@ -102,7 +102,7 @@ The analysis demonstrates that the **choice of machine learning technique should
 
 ---
 
-## 🚀 Installation & Setup
+## Installation & Setup
 
 1. **Clone the repository**
    ```bash
@@ -126,7 +126,7 @@ The analysis demonstrates that the **choice of machine learning technique should
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 1. Launch Jupyter Notebook:
    ```bash
@@ -137,7 +137,7 @@ The analysis demonstrates that the **choice of machine learning technique should
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 Summative_Lab_DataVine_Analytics_Group_4/
@@ -151,7 +151,7 @@ Summative_Lab_DataVine_Analytics_Group_4/
 
 ---
 
-## 👥 Team — Group 4 (DataVine Analytics)
+## Team — Group 4 (DataVine Analytics)
 
 | Name | GitHub Username |
 |------|-----------------|
